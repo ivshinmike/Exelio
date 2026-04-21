@@ -1,0 +1,6 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+exel-factory-7a043ffb9032.json
